@@ -1,23 +1,24 @@
-// PURPOSE: The main connection point for backend that brings together Express, API, and middleware.
+// PURPOSE: This is the main file that starts our backend server.
+
 // PSEUDOCODE:
-// 1. Import Express, our route files, and errorHandler.
 
-// Import express
-// const express = require('express);
+// 1. Bring in Express and our other backend files.
 
-// Create application
-// const app = express(); // express() calls the Express application
+// 2. Create our Express app.
 
-// and errorHandler.
+// 3. Choose a port number (3000 for local development).
 
-// 2. Set PORT = process.env.PORT || 3000 (so it works locally and on Render).
+// 4. Tell Express how to read JSON data sent by the frontend.
 
-// 3. Use express.json() to read incoming JSON data from forms and buttons.
+// 5. Tell Express where to find our frontend files (HTML, CSS, and JavaScript).
 
-// 4. Use express.static('public') to serve our HTML, CSS, and JS files.
+// 6. Connect our three API routes:
+//    - Skills
+//    - Jobs
+//    - Portfolio
 
-// 5. Connect API routes: /api/skills, /api/jobs, and /api/portfolio.
+// 7. Add error handlers:
+//    - Show a 404 error if a route doesn't exist.
+//    - Show a 500 error if something goes wrong.
 
-// 6. Attach 404 and global 500 error-handling middleware at the bottom.
-
-// 7. Start listening on PORT and log a confirmation message.
+// 8. Start the server and display a message saying it's running.
