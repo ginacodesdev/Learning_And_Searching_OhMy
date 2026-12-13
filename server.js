@@ -28,15 +28,15 @@ app.use(express.static('public'));
 
 // Import API route files
 const skillsRoutes = require('./routes/skills');
-const jobsRoutes = require('./routes/jobs');
-const portfolioRoutes = require('./routes/portfolio');
+// const jobsRoutes = require('./routes/jobs');
+// const portfolioRoutes = require('./routes/portfolio');
 
 // require() brings the code from these files into this file so we can connect them to our application
 
 // Connect our API routes
 app.use('/api/skills', skillsRoutes);
-app.use('/app/jobs', jobsRoutes);
-app.use('/app/portfolio', portfolioRoutes);
+// app.use('/app/jobs', jobsRoutes);
+// app.use('/app/portfolio', portfolioRoutes);
 
 
 // 7. Add error handlers:
