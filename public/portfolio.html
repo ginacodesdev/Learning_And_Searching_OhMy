@@ -2,7 +2,7 @@
 Purpose: Interactive Work Summary & Portfolio Builder connecting skills to job readiness 
 
 1. Include the shared navigation bar and link css/style.css 
-2. Build a form for Name, Target Role, Skills, Learned checkboxes, and Project link 
+2. Build a form for Name, Target Role, Skills Learned separated by commas, and Project link 
 3. In js/main.js, we send the form data via POST to '/api/portfolio'
 4. Display validation error messages if server returns 400 or render the formatted summary card 
 
@@ -12,48 +12,69 @@ Purpose: Interactive Work Summary & Portfolio Builder connecting skills to job r
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio Builder | New Developers Hub </title>
+    <title>Portfolio Builder | New Developers Hub</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    
-<<<<<<< HEAD
-// Navigation bar for top of the page 
 
+    <!-- Navigation bar for top of the page -->
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="skills.html">Foundational Skills</a>
+        <a href="jobs.html">Job Search</a>
+        <a href="portfolio.html" class="active">Portfolio Builder</a>
+        <a href="networking.html">Networking</a>
+    </nav>
 
+    <!-- Adding a container -->
+    <main class="container">
 
-// Section for the information regarding the page - Work Summary & Portfolio Builder - research using main or div here 
+        <!-- Add information regarding the page -->
+        <div class="card">
+            <h1>Work Summary & Portfolio Builder</h1>
+            <p>Create a professional summary of your skills, career goals and projects.</p>
+        </div>
 
+        <!-- Form for the Portfolio -->
+        <div class="card">
+            <form id="portfolio-form">
 
-// Form for the Portfolio 
+                <label for="dev-name">Name</label>
+                <input type="text" id="dev-name"
+                    placeholder="Enter your name" required>
 
+                <label for="role-goal">Target Role</label>
+                <input type="text" id="role-goal"
+                    placeholder="Example: Software Developer" required>
 
-//Container to display the summary for this page 
+                <label for="skills-list">Skills Learned</label>
+                <textarea id="skills-list"
+                    placeholder="Example: JavaScript, HTML, CSS, Git"
+                    required></textarea>
 
-=======
-<!--Navigation bar for top of the page --> 
-<!-- Adding a container -->
-<main>
-<h1>Work Summary & Portfolio Builder </h1>
+                <p>Separate each skill with a comma.</p>
 
+                <label for="project-link">Project Link</label>
+                <input type="url" id="project-link"
+                    placeholder="Enter your project or GitHub URL" required>
 
+                <button type="submit" class="btn">
+                    Create Summary
+                </button>
 
-<!-- Form for the Portfolio -->
+            </form>
 
+            <!-- Display validation error messages -->
+            <p id="portfolio-error" class="error-msg"></p>
+        </div>
 
+        <!-- Container to display the summary for this page -->
+        <div id="summary-output"></div>
 
-<!-- Display validation error messages -->
-<p id="portfolio-error"></p>
+    </main>
 
-<!-- Container to display the summary for this page --> 
-<div id="summary-output"></div>
-
-</main>
->>>>>>> f14d19ae351fa448b17306a1d1f69331553de33c
-
-// Link to script 
-<script src="js/main.js"></script>
-
+    <!-- Link to script -->
+    <script src="js/main.js"></script>
 
 </body>
 </html>
