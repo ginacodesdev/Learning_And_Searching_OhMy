@@ -1,12 +1,19 @@
-// ENDPOINTS: GET /api/skills | PATCH /api/skills/:id/practice
-// PURPOSE: Serves our Top 10 Soft & Technical Skills and saves "Mark as Practiced" progress.
-// PSEUDOCODE:
-// 1. Import Express Router and load data/skills.json.
-// 2. GET /api/skills:
-//    - Read optional query parameter: req.query.category (e.g., ?category=soft).
-//    - Input Validation: If category is provided, verify it is "soft" or "technical" (400 if invalid).
-//    - Filter the skills list if requested, otherwise return all 10 skills with status 200.
-// 3. PATCH /api/skills/:id/practice:
-//    - Find the matching skill by req.params.id (return 404 if skill ID doesn't exist).
-//    - Toggle or update its "practiced" status (true/false) and save the update.
-//    - Return status 200 with the updated skill object so the UI stays in sync.
+// PURPOSE: Handles requests for our 10 developer skills
+// and updates their practice progress.
+
+// 1. Import Express Router and load the skills.json file.
+
+// 2. GET /api/skills
+//    - Get the list of skills from skills.json.
+//    - Check if the user wants to see a specific category.
+//    - If the category is "soft" or "technical", show only those skills.
+//    - If the category is invalid, return an error (400).
+//    - If no category is selected, return all 10 skills.
+
+// 3. PATCH /api/skills/:id/practice
+//    - Find the skill using its ID.
+//    - If the skill doesn't exist, return an error (404).
+//    - Change its practiced status (true or false).
+//    - Save the updated information.
+//    - Send the updated skill back to the frontend.
+
