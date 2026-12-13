@@ -40,7 +40,13 @@ app.use('/app/portfolio', portfolioRoutes);
 
 
 // 7. Add error handlers:
+const { notFoundHandler, globalErrorHandler } = require('./middleware/errorHandler');
 //    - Show a 404 error if a route doesn't exist.
+app.use(notFoundHandler);
 //    - Show a 500 error if something goes wrong.
+app.use(globalErrorHandler);
 
 // 8. Start the server and display a message saying it's running.
+app.listen(PORT, () => {
+    console.log(`Server is running on port ${PORT}`);
+});
