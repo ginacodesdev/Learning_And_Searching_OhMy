@@ -8,7 +8,9 @@ const skills = require('../data/skills.json'); // ../data/ because we are going 
 
 // 2. GET /api/skills
 //    - Get the list of skills from skills.json.
-router.get('/', (req, res) => {
+router.get('/', (req, res) => { // req is the request coming from the frontend and res is the respond from the backend
+    res.status(200).json(skills); // successful status code: 200
+    
 
 });
 //    - Check if the user wants to see a specific category.
