@@ -2,6 +2,9 @@
 // and updates their practice progress.
 
 // 1. Import Express Router and load the skills.json file.
+const express = require('express');
+const router = express.Router();
+const skills = require('../data/skills.json');
 
 // 2. GET /api/skills
 //    - Get the list of skills from skills.json.
