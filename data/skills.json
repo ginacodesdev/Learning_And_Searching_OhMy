@@ -3,7 +3,7 @@
     "id": 1,
     "name": "Communication",
     "category": "soft",
-    "importance": "Great developers spend a good amount of time explaining their code, writing Pull Request descriptions, and asking others for help as they do typing the actual code. Clear communication is key to preventing misunderstandings and saves hours of redoing work.",
+    "description": "Great developers spend a good amount of time explaining their code, writing Pull Request descriptions, and asking others for help as they do typing the actual code. Clear communication is key to preventing misunderstandings and saves hours of redoing work.",
     "practiced": false,
     "resources": [
       {
@@ -27,7 +27,7 @@
     "id": 2,
     "name": "Self Advocating",
     "category": "soft",
-    "importance": "The ability to express your needs, express your ideas, and recognize your value to the team.",
+    "description": "The ability to express your needs, express your ideas, and recognize your value to the team.",
     "practiced": false,
     "resources": [
       {
@@ -51,7 +51,7 @@
     "id": 3,
     "name": "Growth Mindset",
     "category": "soft",
-    "importance": "In software development, bugs, code reviews, and encountering unfamiliar tools happens daily. A growth mindset helps you treat feedback and errors made as normal 'clues' for improvement, rather than evidence that you are not a fit or 'cut out' for being a developer.",
+    "description": "In software development, bugs, code reviews, and encountering unfamiliar tools happens daily. A growth mindset helps you treat feedback and errors made as normal 'clues' for improvement, rather than evidence that you are not a fit or 'cut out' for being a developer.",
     "practiced": false,
     "resources": [
       {
@@ -75,7 +75,7 @@
     "id": 4,
     "name": "Community Mindset",
     "category": "soft",
-    "importance": "A community mindset means working together through pair programming and collaboration to learn from others. It also involves being respectful, accepting feedback, following project guidelines, and contributing positively to a team.",
+    "description": "A community mindset means working together through pair programming and collaboration to learn from others. It also involves being respectful, accepting feedback, following project guidelines, and contributing positively to a team.",
     "practiced": false,
     "resources": [
       {
@@ -99,7 +99,7 @@
     "id": 5,
     "name": "Continuous Learning",
     "category": "soft",
-    "importance": "Continuous learning means taking responsibility for your growth as a developer by using documentation and asking questions. It also means moving beyond tutorials by applying what you've learned through independent practice and personal projects.",
+    "description": "Continuous learning means taking responsibility for your growth as a developer by using documentation and asking questions. It also means moving beyond tutorials by applying what you've learned through independent practice and personal projects.",
     "practiced": false,
     "resources": [
       {
@@ -123,7 +123,7 @@
     "id": 6,
     "name": "Adaptability",
     "category": "soft",
-    "importance": "Project priorities, frameworks, and team tools change fast in tech. Junior devs who stay calm, break unfamiliar problems into smaller steps, and adapt without burning out stand out immediately on any engineering team.",
+    "description": "Project priorities, frameworks, and team tools change fast in tech. Junior devs who stay calm, break unfamiliar problems into smaller steps, and adapt without burning out stand out immediately on any engineering team.",
     "practiced": false,
     "resources": [
       {
@@ -147,7 +147,7 @@
     "id": 7,
     "name": "Career Awareness",
     "category": "soft",
-    "importance": "Career awareness means regularly assessing your professional growth and whether your current role aligns with your long-term goals. It involves setting career milestones, recognizing opportunities for improvement, and identifying workplace environments that support or limit your development.",
+    "description": "Career awareness means regularly assessing your professional growth and whether your current role aligns with your long-term goals. It involves setting career milestones, recognizing opportunities for improvement, and identifying workplace environments that support or limit your development.",
     "practiced": false,
     "resources": [
       {
@@ -170,8 +170,8 @@
   {
     "id": 8,
     "name": "Debugging",
-    "category": "hard",
-    "importance": "Debugging is the process of figuring out why your code isn't working as expected, identifying the source of the problem, and fixing it. Instead of randomly changing code until something works, developers use tools and logical steps to understand what is going wrong.",
+    "category": "technical",
+    "description": "Debugging is the process of figuring out why your code isn't working as expected, identifying the source of the problem, and fixing it. Instead of randomly changing code until something works, developers use tools and logical steps to understand what is going wrong.",
     "practiced": false,
     "resources": [
       {
@@ -194,8 +194,8 @@
   {
     "id": 9,
     "name": "Backend API Development",
-    "category": "hard",
-    "importance": "Most modern websites and mobile apps run on APIs behind the scenes. By understanding how requests, responses, HTTP methods (GET, POST), and status codes (200, 400, 404) work, it lets you connect your frontend to real data.",
+    "category": "technical",
+    "description": "Most modern websites and mobile apps run on APIs behind the scenes. By understanding how requests, responses, HTTP methods (GET, POST), and status codes (200, 400, 404) work, it lets you connect your frontend to real data.",
     "practiced": false,
     "resources": [
       {
@@ -218,8 +218,8 @@
   {
     "id": 10,
     "name": "Understanding System Architecture",
-    "category": "hard",
-    "importance": "Developers who understand the 'big picture' of how data travels from a user's browser to a backend server and database make smarter decisions, debug faster, and grow past junior level tasks much quicker.",
+    "category": "technical",
+    "description": "Developers who understand the 'big picture' of how data travels from a user's browser to a backend server and database make smarter decisions, debug faster, and grow past junior level tasks much quicker.",
     "practiced": false,
     "resources": [
       {
