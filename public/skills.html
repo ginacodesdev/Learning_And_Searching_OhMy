@@ -8,3 +8,59 @@ Purpose: Displays our Top 10 Foundational Skills, 3 vetted resources, and practi
 5. In js/main.js add fetch('/apiskills?category=...') and render cards and practice buttons  
 
 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foundational Skills</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation for the page -->
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="skills.html" class="active">Foundational Skills</a>
+        <a href="jobs.html">Job Search</a>
+        <a href="portfolio.html">Portfolio Builder</a>
+        <a href="networking.html">Networking</a>
+    </nav>
+
+    <main class="container">
+
+        <!-- Add the purpose of the page -->
+        <div class="card">
+            <h1>Foundational Skills</h1>
+            <p>Explore technical and soft skills, find learning resources, and track your progress as a developer.</p>
+
+            <!-- Allow users to filter the skills -->
+            <button class="btn filter-btn" data-category="">All Skills</button>
+            <button class="btn filter-btn" data-category="soft">Soft Skills</button>
+            <button class="btn filter-btn" data-category="technical">Technical Skills</button>
+        </div>
+
+        <!-- Display the status of the request -->
+        <p id="skills-status" class="status-msg"></p>
+
+        <!-- Display the skills returned from the backend -->
+        <div id="skills-container" class="card-grid"></div>
+
+    </main>
+
+    <!-- Link the JavaScript file -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>
+    
+
+
+
+
+
+
+
+</body>
+</html>
+<!-- -->

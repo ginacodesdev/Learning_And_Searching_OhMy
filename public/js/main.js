@@ -45,7 +45,7 @@ if (skillsContainer) {
             }
 
             // Display the skills
-            renderSkills(data.skills);
+            renderSkills(data);
 
             skillsStatus.textContent = "";
 
@@ -68,7 +68,7 @@ if (skillsContainer) {
 
             // Add the skill title
             const title = document.createElement("h3");
-            title.textContent = skill.title;
+            title.textContent = skill.name;
 
             // Add the category
             const category = document.createElement("p");
