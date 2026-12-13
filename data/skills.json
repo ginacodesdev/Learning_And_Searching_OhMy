@@ -1,6 +1,242 @@
 [
   {
-    "_comment": "Placeholder file: We will paste our 10 curated soft and technical skills + 3 vetted resources here in the next coding session."
+    "id": 1,
+    "name": "Communication",
+    "category": "soft",
+    "importance": "Great developers spend a good amount of time explaining their code, writing Pull Request descriptions, and asking others for help as they do typing the actual code. Clear communication is key to preventing misunderstandings and saves hours of redoing work.",
+    "practiced": false,
+    "resources": [
+      {
+        "title": "Communication Skills Every Software Engineer Needs",
+        "type": "Article",
+        "url": "https://dev.to/thawkin3/beyond-code-communication-skills-every-software-engineer-needs-5714"
+      },
+      {
+        "title": "How to Communicate as a Software Developer",
+        "type": "Video",
+        "url": "https://www.youtube.com/watch?v=lOvEOlCcMBI"
+      },
+      {
+        "title": "Ask Better Questions as a Junior Developer",
+        "type": "Practice",
+        "url": "https://dev.to/erikmelone/how-to-ask-the-right-questions-as-a-junior-developer-5701"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Self Advocating",
+    "category": "soft",
+    "importance": "The ability to express your needs, express your ideas, and recognize your value to the team.",
+    "practiced": false,
+    "resources": [
+      {
+        "title": "How to Advocate for Yourself at Work as a Young Professional",
+        "type": "Article",
+        "url": "https://www.stjohns.edu/news-media/johnnies-blog/advocate-for-yourself-young-professionals"
+      },
+      {
+        "title": "The Secret to Self-Advocacy | Bhavana Bartholf | TEDxWaterStreet",
+        "type": "Video",
+        "url": "https://www.youtube.com/watch?v=FkgQ9f7KJaw"
+      },
+      {
+        "title": "Self-Advocacy Phrase Practice",
+        "type": "Practice",
+        "url": "https://docs.google.com/document/d/e/2PACX-1vTnd-iCXYy5FdMILZwN3rSLV7w3Lay-I3UYJhCopshq_YmTBauCtO9QEp3hPcIGG73aLMSP2znxsQmT/pub"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Growth Mindset",
+    "category": "soft",
+    "importance": "In software development, bugs, code reviews, and encountering unfamiliar tools happens daily. A growth mindset helps you treat feedback and errors made as normal 'clues' for improvement, rather than evidence that you are not a fit or 'cut out' for being a developer.",
+    "practiced": false,
+    "resources": [
+      {
+        "title": "How to Develop the Right Mindset as a Programmer",
+        "type": "Article",
+        "url": "https://dev.to/jenueldev/how-to-develop-the-right-mindset-as-a-programmer-37ef"
+      },
+      {
+        "title": "Developing a Growth Mindset with Carol Dweck,",
+        "type": "Video",
+        "url": "https://www.youtube.com/watch?v=hiiEeMN7vbQ"
+      },
+      {
+        "title": "Growth Mindset for Programmers",
+        "type": "Practice",
+        "url": "https://mergesociety.com/tech/growth-mindset-for-programmers"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Community Mindset",
+    "category": "soft",
+    "importance": "A community mindset means working together through pair programming and collaboration to learn from others. It also involves being respectful, accepting feedback, following project guidelines, and contributing positively to a team.",
+    "practiced": false,
+    "resources": [
+      {
+        "title": "10 ways to build a developer community",
+        "type": "Article",
+        "url": "https://www.apideck.com/blog/ten-ways-to-build-a-developer-community#10-tips-for-building-a-strong-developer-community"
+      },
+      {
+        "title": "How Can Developers Harness the Software Developer Community?",
+        "type": "Video",
+        "url": "https://www.youtube.com/watch?v=Hg0aOEfnv2c"
+      },
+      {
+        "title": "Practice Pair Programming",
+        "type": "Practice",
+        "url": "https://exercism.org/"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Continuous Learning",
+    "category": "soft",
+    "importance": "Continuous learning means taking responsibility for your growth as a developer by using documentation and asking questions. It also means moving beyond tutorials by applying what you've learned through independent practice and personal projects.",
+    "practiced": false,
+    "resources": [
+      {
+        "title": "How to Grow as a Software Engineer - 5 Tips",
+        "type": "Article",
+        "url": "https://kendru.github.io/career/2021/10/27/how-to-grow-as-a-new-software-engineer/"
+      },
+      {
+        "title": "How To Grow As A Software Developer",
+        "type": "Video",
+        "url": "https://www.youtube.com/watch?v=VEMyVrPC7Uw"
+      },
+      {
+        "title": "Resources for Developers, by Developers",
+        "type": "Practice",
+        "url": "https://developer.mozilla.org/en-US/"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Adaptability",
+    "category": "soft",
+    "importance": "Project priorities, frameworks, and team tools change fast in tech. Junior devs who stay calm, break unfamiliar problems into smaller steps, and adapt without burning out stand out immediately on any engineering team.",
+    "practiced": false,
+    "resources": [
+      {
+        "title": "What Do Junior Developers Actually Do",
+        "type": "Article",
+        "url": "https://youtu.be/8XwpjsYrDd4?si=DB7YHJzF79kpmEPo"
+      },
+      {
+        "title": "How To Survive The Junior Dev Phase",
+        "type": "Video",
+        "url": "https://youtu.be/2otr4gr8Jmk?si=zj0BhGMM64Tl2FHu"
+      },
+      {
+        "title": "The 5 Skills That Make Junior Developers Stand Out",
+        "type": "Practice",
+        "url": "https://youtu.be/vpQEmbMqTGM?si=DzrN-KhdSK_ZOTXU"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Career Awareness",
+    "category": "soft",
+    "importance": "Career awareness means regularly assessing your professional growth and whether your current role aligns with your long-term goals. It involves setting career milestones, recognizing opportunities for improvement, and identifying workplace environments that support or limit your development.",
+    "practiced": false,
+    "resources": [
+      {
+        "title": "What’s Holding Back Your Career Development?",
+        "type": "Article",
+        "url": "https://hbr.org/2022/12/whats-holding-back-your-career-development"
+      },
+      {
+        "title": "How to Find Work You Love",
+        "type": "Video",
+        "url": "https://www.ted.com/talks/scott_dinsmore_how_to_find_work_you_love"
+      },
+      {
+        "title": "Career Assessment",
+        "type": "Practice",
+        "url":"https://www.careeronestop.org/ExploreCareers/Assessments/what-is-assessment.aspx?secondaryNavPanels=AQ%3D%3D"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Debugging",
+    "category": "hard",
+    "importance": "Debugging is the process of figuring out why your code isn't working as expected, identifying the source of the problem, and fixing it. Instead of randomly changing code until something works, developers use tools and logical steps to understand what is going wrong.",
+    "practiced": false,
+    "resources": [
+      {
+        "title": "JavaScript Debugging MDN Web Docs",
+        "type": "Article",
+        "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Debugging_JavaScript"
+      },
+      {
+        "title": "Debug JavaScript",
+        "type": "Video",
+        "url": "https://developer.chrome.com/docs/devtools"
+      },
+      {
+        "title": "Debug Exercise",
+        "type": "Practice",
+        "url":"https://docs.google.com/document/d/e/2PACX-1vQyVYDJ2EuaEgkb5CUmBusDPrxPCLzyzAUq4eNrD8uLCprB5nsnwx5bIopF7ZbU3zrtIoQSmZqnW0mx/pub"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Backend API Development",
+    "category": "hard",
+    "importance": "Most modern websites and mobile apps run on APIs behind the scenes. By understanding how requests, responses, HTTP methods (GET, POST), and status codes (200, 400, 404) work, it lets you connect your frontend to real data.",
+    "practiced": false,
+    "resources": [
+      {
+        "title": "How to use an API",
+        "type": "Article",
+        "url": "https://dev.to/fallon_jimmy/how-to-use-an-api-a-tutorial-for-beginners-1m5a"
+      },
+      {
+        "title": "What is a REST API?,",
+        "type": "Video",
+        "url": "https://www.youtube.com/watch?v=k9ulIwshg5Y"
+      },
+      {
+        "title": "Learn ReST API from scratch",
+        "type": "Practice",
+        "url":"https://api101.org/en/learn-rest-api-from-scratch"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Understanding System Architecture",
+    "category": "hard",
+    "importance": "Developers who understand the 'big picture' of how data travels from a user's browser to a backend server and database make smarter decisions, debug faster, and grow past junior level tasks much quicker.",
+    "practiced": false,
+    "resources": [
+      {
+        "title": "Becoming a Better Software Developer: A Beginner's Guide",
+        "type": "Article",
+        "url": "https://dev.to/cglikpo/becoming-a-better-software-developer-a-beginner-s-guide-4h4f"
+      },
+      {
+        "title": "Intro to Software Architecture",
+        "type": "Video",
+        "url": "https://youtu.be/k3hKLd7vYZ8?si=1cllyDBBkXD3UKUR"
+      },
+      {
+        "title": "System Design For Beginners",
+        "type": "Practice",
+        "url":"https://youtu.be/SE2KF-vxvS0?si=5hA2Rlbn3hMv-0GN"
+      }
+    ]
   }
 ]
-
