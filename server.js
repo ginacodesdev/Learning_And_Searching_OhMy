@@ -35,8 +35,8 @@ const skillsRoutes = require('./routes/skills');
 
 // Connect our API routes
 app.use('/api/skills', skillsRoutes);
-// app.use('/app/jobs', jobsRoutes);
-// app.use('/app/portfolio', portfolioRoutes);
+// app.use('/api/jobs', jobsRoutes);
+// app.use('/api/portfolio', portfolioRoutes);
 
 
 // 7. Add error handlers:
