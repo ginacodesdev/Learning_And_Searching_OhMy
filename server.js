@@ -26,6 +26,19 @@ app.use(express.static('public'));
 //    - Jobs
 //    - Portfolio
 
+// Import API route files
+const skillsRoutes = require('./routes/skills');
+const jobsRoutes = require('./routes/jobs');
+const portfolioRoutes = require('./routes/portfolio');
+
+// require() brings the code from these files into this file so we can connect them to our application
+
+// Connect our API routes
+app.use('/api/skills', skillsRoutes);
+app.use('/app/jobs', jobsRoutes);
+app.use('/app/portfolio', portfolioRoutes);
+
+
 // 7. Add error handlers:
 //    - Show a 404 error if a route doesn't exist.
 //    - Show a 500 error if something goes wrong.
